@@ -1,4 +1,5 @@
 Amazon E-Commerce Website (Frontend)
+
 A beginner-friendly, frontend-only Amazon-inspired e-commerce website
 built with HTML5 and CSS3.
 
