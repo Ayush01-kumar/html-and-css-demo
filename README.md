@@ -1,4 +1,4 @@
-Amazon E-Commerce Website (Frontend)
+                                                          ## Amazon E-Commerce Website (Frontend)
 
 A beginner-friendly, frontend-only Amazon-inspired e-commerce website
 built with HTML5 and CSS3.
@@ -12,7 +12,7 @@ structure, styling, and the use of images in a website.
 Project status: Frontend demo only. There is no backend, database,
 authentication, or real order/payment processing.
 
-Live Demo
+##Live Demo
 View the deployed website
 Built With
 . HTML5 --- webpage structure and content
@@ -34,14 +34,14 @@ furnitures_image.jpg        Furniture category image
 health_image.jpg            Health category image
 makeup_image.jpg            Makeup category image
 phones_image.jpg            Phones category image
-What This Project Covers
+##What This Project Covers
 . Creating a webpage structure with HTML.
 . Styling page elements and layouts with CSS.
 . Using image assets to make an e-commerce-style storefront.
 . Organizing HTML, CSS, and image files in one project.
 . Practicing by recreating the look and feel of a familiar online
   shopping website.
-Project Flowchart
+##Project Flowchart
 The diagram below shows how the main files work together to display the
 frontend website.
 ```mermaid
@@ -55,7 +55,7 @@ flowchart TD
     E --> F
     F --> G[Amazon-inspired storefront is displayed]
 ```
-How to Run Locally
+                                                              #How to Run Locally
 1. Clone this repository:
    git clone <your-repository-url>
 2. Open the downloaded project folder.
@@ -71,7 +71,8 @@ implemented:
 . Functional cart and checkout backed by a server
 . Payment processing
 . Order management
-What I Learned
+##What I Learned
+
 Building this project helped me move beyond just learning HTML and CSS
 syntax. I got my first hands-on experience putting files together into a
 website, styling a page, working with image assets, and using GitHub to
